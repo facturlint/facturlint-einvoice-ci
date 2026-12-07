@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "facturlint-einvoice-ci"
+version = "0.1.0"
+description = "Zero-dependency Python CLI & GitHub Action for EU e-invoicing checks (Factur-X, ZUGFeRD 2.5, XRechnung 3.0.2, Leitweg-ID Mod 97-10)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  { name = "FacturLint", email = "contact@facturlint.com" }
+]
+
+[project.urls]
+Homepage = "https://facturlint.com/en"
+Repository = "https://github.com/facturlint/facturlint-einvoice-ci"
+
+[project.scripts]
+facturlint-ci = "facturlint_einvoice_ci.cli:main"
